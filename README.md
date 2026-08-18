@@ -1,3 +1,5 @@
+
+
 # Habitats
 
 Found out facts and the weather from any country in the world. I built this app as a way to hone my nextjs/React skills when working with API's.
@@ -13,6 +15,7 @@ Found out facts and the weather from any country in the world. I built this app 
 * Pages are statically generated on build time by nextjs. 
 * Country pages display information about the country from the REST countries API.
 * Weather is displayed for the countries capital city, data from Open Weather API.
+* Weather data requires the NEXT_PUBLIC_OPEN_WEATHER_API_KEY environment variable.
 * Weather component is styled dependent on temperature. From light blue to a dark red.
 * Styled with TailwindCSS
 
